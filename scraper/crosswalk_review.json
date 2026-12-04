@@ -1,14 +1,21 @@
 {
-  "generated_at": "2026-11-30T19:38:46.786107+00:00",
+  "generated_at": "2026-12-04T06:43:54.369532+00:00",
   "mode": "incremental",
   "new_leagues": [],
   "new_teams": [],
   "new_nationals": [
     {
-      "espn_id": "22035",
-      "espn_name": "Bhutan",
-      "gfr_api_football_id": 20452,
-      "gfr_team_name": "Bhutan",
+      "espn_id": "134194",
+      "espn_name": "Aruba",
+      "gfr_api_football_id": 19137,
+      "gfr_team_name": "Aruba",
+      "gender": "women"
+    },
+    {
+      "espn_id": "134193",
+      "espn_name": "Suriname",
+      "gfr_api_football_id": 18447,
+      "gfr_team_name": "Suriname",
       "gender": "women"
     }
   ],
@@ -587,6 +594,14 @@
       "gender": "women",
       "espn_league_slug": "ned.w.1",
       "best_score": 0.353
+    },
+    {
+      "espn_id": "8170",
+      "espn_name": "Kongsvinger",
+      "country": "Norway",
+      "gender": "men",
+      "espn_league_slug": "nor.1.promotion.relegation",
+      "best_score": 0.471
     },
     {
       "espn_id": "602",

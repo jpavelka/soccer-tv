@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T19:38:46.786107+00:00",
-  "count": 339,
+  "generated_at": "2026-12-04T06:43:54.369532+00:00",
+  "count": 341,
   "teams": [
     {
       "espn_id": "162",
@@ -1357,6 +1357,14 @@
     {
       "espn_id": "134158",
       "gfr_api_football_id": 19415
+    },
+    {
+      "espn_id": "134193",
+      "gfr_api_football_id": 18447
+    },
+    {
+      "espn_id": "134194",
+      "gfr_api_football_id": 19137
     }
   ]
 }
