@@ -1,24 +1,9 @@
 {
-  "generated_at": "2026-12-04T06:43:54.369532+00:00",
+  "generated_at": "2026-12-07T20:05:04.355435+00:00",
   "mode": "incremental",
   "new_leagues": [],
   "new_teams": [],
-  "new_nationals": [
-    {
-      "espn_id": "134194",
-      "espn_name": "Aruba",
-      "gfr_api_football_id": 19137,
-      "gfr_team_name": "Aruba",
-      "gender": "women"
-    },
-    {
-      "espn_id": "134193",
-      "espn_name": "Suriname",
-      "gfr_api_football_id": 18447,
-      "gfr_team_name": "Suriname",
-      "gender": "women"
-    }
-  ],
+  "new_nationals": [],
   "fuzzy_leagues": [],
   "fuzzy_teams": [
     {
@@ -484,22 +469,6 @@
       "best_score": 0.333
     },
     {
-      "espn_id": "131554",
-      "espn_name": "TBD Away",
-      "country": "Honduras",
-      "gender": "men",
-      "espn_league_slug": "hon.1",
-      "best_score": 0.4
-    },
-    {
-      "espn_id": "131556",
-      "espn_name": "TBD Home",
-      "country": "Honduras",
-      "gender": "men",
-      "espn_league_slug": "hon.1",
-      "best_score": 0.4
-    },
-    {
       "espn_id": "8896",
       "espn_name": "Churchill Brothers",
       "country": "India",
@@ -618,6 +587,22 @@
       "gender": "men",
       "espn_league_slug": "nor.1.promotion.relegation",
       "best_score": 0.5
+    },
+    {
+      "espn_id": "131554",
+      "espn_name": "TBD Away",
+      "country": "Norway",
+      "gender": "men",
+      "espn_league_slug": "nor.1.promotion.relegation",
+      "best_score": 0.308
+    },
+    {
+      "espn_id": "131556",
+      "espn_name": "TBD Home",
+      "country": "Norway",
+      "gender": "men",
+      "espn_league_slug": "nor.1.promotion.relegation",
+      "best_score": 0.462
     },
     {
       "espn_id": "17671",
