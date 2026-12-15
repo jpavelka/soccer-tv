@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-12-07T20:05:04.355435+00:00",
+  "generated_at": "2026-12-15T02:29:12.205029+00:00",
   "mode": "incremental",
-  "new_leagues": [],
-  "new_teams": [],
+  "new_leagues": [
+    {
+      "espn_slug": "ger.playoff.relegation",
+      "espn_name": "German Bundesliga Promotion/Relegation Playoff",
+      "country": "Germany",
+      "gender": "men",
+      "gfr_league_name": "Bundesliga",
+      "match": "token"
+    },
+    {
+      "espn_slug": "fra.1.promotion.relegation",
+      "espn_name": "French Ligue 1 Promotion/Relegation Playoffs",
+      "country": "France",
+      "gender": "men",
+      "gfr_league_name": "Ligue 1",
+      "match": "token"
+    },
+    {
+      "espn_slug": "sco.1.promotion.relegation",
+      "espn_name": "Scottish Premiership Promotion/Relegation Playoffs",
+      "country": "Scotland",
+      "gender": "men",
+      "gfr_league_name": "Premiership",
+      "match": "token"
+    },
+    {
+      "espn_slug": "ned.playoff.relegation",
+      "espn_name": "Dutch Eredivisie Promotion/Relegation Playoffs",
+      "country": "Netherlands",
+      "gender": "men",
+      "gfr_league_name": "Eredivisie",
+      "match": "token"
+    },
+    {
+      "espn_slug": "chi.1.promotion.relegation",
+      "espn_name": "Chilean Primera Divisi\u00f3n Promotion/Relegation Playoffs",
+      "country": "Chile",
+      "gender": "men",
+      "gfr_league_name": "Primera Division",
+      "match": "token"
+    }
+  ],
+  "new_teams": [
+    {
+      "espn_id": "10139",
+      "espn_name": "Copiap\u00f3",
+      "gfr_api_football_id": 2343,
+      "gfr_team_name": "Deportes Copiapo",
+      "match": "token"
+    }
+  ],
   "new_nationals": [],
   "fuzzy_leagues": [],
   "fuzzy_teams": [
@@ -79,6 +128,18 @@
       "gender": "men"
     },
     {
+      "espn_slug": "ger.2.promotion.relegation",
+      "espn_name": "German Bundesliga 2. Promotion/Relegation Playoffs",
+      "country": "Germany",
+      "gender": "men"
+    },
+    {
+      "espn_slug": "ned.3.promotion.relegation",
+      "espn_name": "Dutch Tweede Divisie Promotion/Relegation Playoffs",
+      "country": "Netherlands",
+      "gender": "men"
+    },
+    {
       "espn_slug": "arg.copa_de_la_superliga",
       "espn_name": "Argentine Copa de la Superliga",
       "country": "Argentina",
@@ -142,6 +203,12 @@
       "espn_slug": "slv.1",
       "espn_name": "Salvadoran Primera Division",
       "country": "El Salvador",
+      "gender": "men"
+    },
+    {
+      "espn_slug": "chn.1.promotion.relegation",
+      "espn_name": "Chinese Super League Promotion/Relegation Playoffs",
+      "country": "China",
       "gender": "men"
     },
     {
@@ -589,22 +656,6 @@
       "best_score": 0.5
     },
     {
-      "espn_id": "131554",
-      "espn_name": "TBD Away",
-      "country": "Norway",
-      "gender": "men",
-      "espn_league_slug": "nor.1.promotion.relegation",
-      "best_score": 0.308
-    },
-    {
-      "espn_id": "131556",
-      "espn_name": "TBD Home",
-      "country": "Norway",
-      "gender": "men",
-      "espn_league_slug": "nor.1.promotion.relegation",
-      "best_score": 0.462
-    },
-    {
       "espn_id": "17671",
       "espn_name": "Sportivo San Lorenzo",
       "country": "Paraguay",
@@ -727,16 +778,6 @@
     {
       "espn_id": "10596",
       "espn_name": "St. Martin",
-      "gender": "men"
-    },
-    {
-      "espn_id": "131554",
-      "espn_name": "TBD Away",
-      "gender": "men"
-    },
-    {
-      "espn_id": "131556",
-      "espn_name": "TBD Home",
       "gender": "men"
     },
     {
@@ -867,6 +908,14 @@
       "expected_gfr_league": "Championship",
       "actual_gfr_league": "League One",
       "gfr_team_name": "Queen of the South"
+    },
+    {
+      "espn_id": "10139",
+      "espn_name": "Copiap\u00f3",
+      "espn_league_slug": "chi.1.promotion.relegation",
+      "expected_gfr_league": "Primera Division",
+      "actual_gfr_league": "Primera B",
+      "gfr_team_name": "Deportes Copiapo"
     }
   ],
   "team_collisions_rejected": [],

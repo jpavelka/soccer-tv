@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T20:05:04.355435+00:00",
-  "count": 63,
+  "generated_at": "2026-12-15T02:29:12.205029+00:00",
+  "count": 68,
   "leagues": [
     {
       "espn_slug": "arg.1",
@@ -40,6 +40,10 @@
     },
     {
       "espn_slug": "chi.1",
+      "gfr_api_football_id": 265
+    },
+    {
+      "espn_slug": "chi.1.promotion.relegation",
       "gfr_api_football_id": 265
     },
     {
@@ -103,6 +107,10 @@
       "gfr_api_football_id": 61
     },
     {
+      "espn_slug": "fra.1.promotion.relegation",
+      "gfr_api_football_id": 61
+    },
+    {
       "espn_slug": "fra.2",
       "gfr_api_football_id": 62
     },
@@ -117,6 +125,10 @@
     {
       "espn_slug": "ger.2",
       "gfr_api_football_id": 79
+    },
+    {
+      "espn_slug": "ger.playoff.relegation",
+      "gfr_api_football_id": 78
     },
     {
       "espn_slug": "gre.1",
@@ -163,6 +175,10 @@
       "gfr_api_football_id": 89
     },
     {
+      "espn_slug": "ned.playoff.relegation",
+      "gfr_api_football_id": 88
+    },
+    {
       "espn_slug": "ned.w.1",
       "gfr_api_football_id": 91
     },
@@ -200,6 +216,10 @@
     },
     {
       "espn_slug": "sco.1",
+      "gfr_api_football_id": 179
+    },
+    {
+      "espn_slug": "sco.1.promotion.relegation",
       "gfr_api_football_id": 179
     },
     {
