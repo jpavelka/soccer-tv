@@ -1,57 +1,8 @@
 {
-  "generated_at": "2026-12-15T02:29:12.205029+00:00",
+  "generated_at": "2026-12-17T13:39:41.576521+00:00",
   "mode": "incremental",
-  "new_leagues": [
-    {
-      "espn_slug": "ger.playoff.relegation",
-      "espn_name": "German Bundesliga Promotion/Relegation Playoff",
-      "country": "Germany",
-      "gender": "men",
-      "gfr_league_name": "Bundesliga",
-      "match": "token"
-    },
-    {
-      "espn_slug": "fra.1.promotion.relegation",
-      "espn_name": "French Ligue 1 Promotion/Relegation Playoffs",
-      "country": "France",
-      "gender": "men",
-      "gfr_league_name": "Ligue 1",
-      "match": "token"
-    },
-    {
-      "espn_slug": "sco.1.promotion.relegation",
-      "espn_name": "Scottish Premiership Promotion/Relegation Playoffs",
-      "country": "Scotland",
-      "gender": "men",
-      "gfr_league_name": "Premiership",
-      "match": "token"
-    },
-    {
-      "espn_slug": "ned.playoff.relegation",
-      "espn_name": "Dutch Eredivisie Promotion/Relegation Playoffs",
-      "country": "Netherlands",
-      "gender": "men",
-      "gfr_league_name": "Eredivisie",
-      "match": "token"
-    },
-    {
-      "espn_slug": "chi.1.promotion.relegation",
-      "espn_name": "Chilean Primera Divisi\u00f3n Promotion/Relegation Playoffs",
-      "country": "Chile",
-      "gender": "men",
-      "gfr_league_name": "Primera Division",
-      "match": "token"
-    }
-  ],
-  "new_teams": [
-    {
-      "espn_id": "10139",
-      "espn_name": "Copiap\u00f3",
-      "gfr_api_football_id": 2343,
-      "gfr_team_name": "Deportes Copiapo",
-      "match": "token"
-    }
-  ],
+  "new_leagues": [],
+  "new_teams": [],
   "new_nationals": [],
   "fuzzy_leagues": [],
   "fuzzy_teams": [
@@ -806,6 +757,14 @@
       "gfr_team_name": "Dender"
     },
     {
+      "espn_id": "10139",
+      "espn_name": "Copiap\u00f3",
+      "espn_league_slug": "chi.1.promotion.relegation",
+      "expected_gfr_league": "Primera Division",
+      "actual_gfr_league": "Primera B",
+      "gfr_team_name": "Deportes Copiapo"
+    },
+    {
       "espn_id": "7445",
       "espn_name": "Internacional de Bogot\u00e1",
       "espn_league_slug": "col.1",
@@ -862,6 +821,30 @@
       "gfr_team_name": "Crystal Palace"
     },
     {
+      "espn_id": "11884",
+      "espn_name": "Red Star FC 93",
+      "espn_league_slug": "fra.1.promotion.relegation",
+      "expected_gfr_league": "Ligue 1",
+      "actual_gfr_league": "Ligue 2",
+      "gfr_team_name": "Red Star"
+    },
+    {
+      "espn_id": "7719",
+      "espn_name": "Rodez Aveyron",
+      "espn_league_slug": "fra.1.promotion.relegation",
+      "expected_gfr_league": "Ligue 1",
+      "actual_gfr_league": "Ligue 2",
+      "gfr_team_name": "Rodez"
+    },
+    {
+      "espn_id": "178",
+      "espn_name": "Saint-\u00c9tienne",
+      "espn_league_slug": "fra.1.promotion.relegation",
+      "expected_gfr_league": "Ligue 1",
+      "actual_gfr_league": "Ligue 2",
+      "gfr_team_name": "Saint-Etienne"
+    },
+    {
       "espn_id": "22530",
       "espn_name": "Bryne",
       "espn_league_slug": "nor.1.promotion.relegation",
@@ -886,6 +869,30 @@
       "gfr_team_name": "Ural"
     },
     {
+      "espn_id": "252",
+      "espn_name": "Arbroath",
+      "espn_league_slug": "sco.1.promotion.relegation",
+      "expected_gfr_league": "Premiership",
+      "actual_gfr_league": "Championship",
+      "gfr_team_name": "Arbroath"
+    },
+    {
+      "espn_id": "265",
+      "espn_name": "Dunfermline Athletic",
+      "espn_league_slug": "sco.1.promotion.relegation",
+      "expected_gfr_league": "Premiership",
+      "actual_gfr_league": "Championship",
+      "gfr_team_name": "Dunfermline Athletic"
+    },
+    {
+      "espn_id": "247",
+      "espn_name": "Partick Thistle",
+      "espn_league_slug": "sco.1.promotion.relegation",
+      "expected_gfr_league": "Premiership",
+      "actual_gfr_league": "Championship",
+      "gfr_team_name": "Partick Thistle"
+    },
+    {
       "espn_id": "2500",
       "espn_name": "Airdrieonians",
       "espn_league_slug": "sco.2.promotion.relegation",
@@ -908,14 +915,6 @@
       "expected_gfr_league": "Championship",
       "actual_gfr_league": "League One",
       "gfr_team_name": "Queen of the South"
-    },
-    {
-      "espn_id": "10139",
-      "espn_name": "Copiap\u00f3",
-      "espn_league_slug": "chi.1.promotion.relegation",
-      "expected_gfr_league": "Primera Division",
-      "actual_gfr_league": "Primera B",
-      "gfr_team_name": "Deportes Copiapo"
     }
   ],
   "team_collisions_rejected": [],
