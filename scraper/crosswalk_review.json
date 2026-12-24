@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:39:41.576521+00:00",
+  "generated_at": "2026-12-24T14:15:12.228420+00:00",
   "mode": "incremental",
   "new_leagues": [],
   "new_teams": [],
@@ -645,6 +645,14 @@
       "gender": "men",
       "espn_league_slug": "sco.2",
       "best_score": 0.381
+    },
+    {
+      "espn_id": "3630",
+      "espn_name": "Falkenbergs FF",
+      "country": "Sweden",
+      "gender": "men",
+      "espn_league_slug": "swe.1",
+      "best_score": 0.522
     },
     {
       "espn_id": "6545",
