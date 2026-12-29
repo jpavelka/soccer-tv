@@ -19,8 +19,13 @@ const getDateGames = (dt: string) => {
 }
 
 const dateNDaysFromNow = (n: number) => {
+	// Shift so the UTC fields read as local wall-clock time, then do the day
+	// arithmetic with the UTC setter. (Local `setDate` on the shifted value
+	// double-applies the offset and lands a day late in zones behind UTC.)
 	const tzoffset = (new Date()).getTimezoneOffset() * 60000;
-	return new Date(new Date(Date.now() - tzoffset).setDate(new Date().getDate() + n)).toISOString().slice(0, 10);
+	const d = new Date(Date.now() - tzoffset);
+	d.setUTCDate(d.getUTCDate() + n);
+	return d.toISOString().slice(0, 10);
 }
 
 // The local (browser-timezone) calendar date a kickoff falls on, YYYY-MM-DD.
